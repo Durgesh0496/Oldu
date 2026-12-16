@@ -5,6 +5,8 @@ Made by <b>DURGESH JANGID</b>.</p>
 
 <p align="center"><img src="assets/home.jpg" width="760" alt="Oldu home screen"></p>
 
+<p align="center"><i>The name <b>“Oldu”</b> comes from <b>“All Do”</b> — because it does it <b>all</b>: every site, every video, every photo, even whole Google Drive folders, in one simple app.</i></p>
+
 ---
 
 ## ✨ Features
