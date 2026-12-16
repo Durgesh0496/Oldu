@@ -1,17 +1,28 @@
-# Oldu — Free Video & Google Drive Downloader for Mac
+<h1 align="center">Oldu</h1>
+<p align="center"><b>Free Video &amp; Google Drive Downloader for Mac</b><br>
+Download from YouTube, Instagram, Facebook, Pinterest, X, Vimeo &amp; <b>1000+ sites</b> — and whole <b>Google Drive folders</b> in one click.<br>
+Made by <b>DURGESH JANGID</b>.</p>
 
-**Oldu** lets you download videos and photos from YouTube, Instagram, Facebook, Pinterest, X, Vimeo and **1000+ sites**, and download **whole Google Drive folders** in one click — every file at its original quality, sub‑folders kept as they are.
-
-Made by **DURGESH JANGID**.
+<p align="center"><img src="assets/home.jpg" width="760" alt="Oldu home screen"></p>
 
 ---
 
 ## ✨ Features
 - Paste any link → pick quality → download. Audio (MP3) too.
-- **Google Drive folders**: no zip, no 2 GB parts — pick the files you want and download the whole folder.
-- Pause / resume, progress, speed and time‑left.
+- **Google Drive folders**: no zip, no 2 GB parts — pick the files you want and download the whole folder, sub‑folders kept as they are.
+- Pause / resume, with live progress, speed and time‑left.
 - 4 themes, light & dark.
 - Everything packed in — no Python, no setup, nothing else to install.
+
+## 📸 A look inside
+
+| Whole Google Drive folders | Settings &amp; history |
+|:--:|:--:|
+| <img src="assets/drive.jpg" width="400" alt="Drive folder downloader"> | <img src="assets/settings.jpg" width="400" alt="Settings and history"> |
+
+| 4 built‑in themes | |
+|:--:|:--:|
+| <img src="assets/themes.jpg" width="400" alt="Themes"> | Oldu Violet · Light Glass · Studio Black &amp; Gold · Ocean Blue |
 
 ## 💻 Requirements
 - macOS 12 (Monterey) or newer. Apple Silicon **and** Intel Macs.
@@ -40,7 +51,7 @@ This only means the app isn’t signed with a paid Apple certificate — it is s
 
 **Easy way — Settings**
 1. Try to open Oldu once (you’ll see the warning — click Done/Cancel).
-2. Open **System Settings → Privacy & Security**.
+2. Open **System Settings → Privacy &amp; Security**.
 3. Scroll down — you’ll see *“Oldu was blocked”* — click **Open Anyway**.
 4. Open Oldu again and click **Open**.
 
@@ -59,4 +70,4 @@ DM on Instagram: [**@durgesh0496**](https://www.instagram.com/durgesh0496)
 
 ---
 
-© 2026 DURGESH JANGID. Free to use.
+<p align="center">© 2026 DURGESH JANGID. Free to use.</p>
