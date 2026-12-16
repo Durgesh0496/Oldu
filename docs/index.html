@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oldu — Free Video & Google Drive Downloader for Mac</title>
+<meta name="description" content="Oldu is a free Mac app to download videos from YouTube, Instagram & 1000+ sites, and whole Google Drive folders in one click. By DURGESH JANGID.">
+<style>
+  :root{ --bg:#0d0a14; --card:#171320; --line:#2a2340; --ink:#f3eefc; --dim:#a79fc0;
+         --v1:#ff5ea8; --v2:#8b5cf6; --grad:linear-gradient(135deg,#ff5ea8,#8b5cf6); }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       background-image:radial-gradient(900px 500px at 80% -10%,rgba(139,92,246,.22),transparent),radial-gradient(700px 450px at 0% 0%,rgba(255,94,168,.16),transparent);}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}
+  .logo{width:40px;height:40px;border-radius:11px;background:var(--grad);display:grid;place-items:center;font-size:20px}
+  .btn{display:inline-block;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;
+       padding:15px 26px;border-radius:14px;box-shadow:0 10px 30px rgba(139,92,246,.35);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--ink)}
+  .hero{text-align:center;padding:40px 0 10px}
+  .hero h1{font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.02em;margin-bottom:16px}
+  .hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--dim);font-size:clamp(16px,2.2vw,20px);max-width:620px;margin:0 auto 26px}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .note{color:var(--dim);font-size:13px;margin-top:12px}
+  .shot{margin:40px auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);max-width:100%;display:block}
+  .name{margin:46px auto;max-width:720px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .name b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h2{text-align:center;font-size:clamp(24px,4vw,34px);margin:50px 0 8px}
+  .sub{text-align:center;color:var(--dim);margin-bottom:26px}
+  .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .f .i{font-size:26px;margin-bottom:8px}
+  .f h3{font-size:17px;margin-bottom:4px}
+  .f p{color:var(--dim);font-size:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  .grid2 img{width:100%;border-radius:16px;border:1px solid var(--line)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  .steps{max-width:720px;margin:0 auto;counter-reset:s}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;display:flex;gap:14px}
+  .step::before{counter-increment:s;content:counter(s);background:var(--grad);color:#fff;font-weight:800;
+      width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
+  .warn{max-width:720px;margin:22px auto;background:#2a1a10;border:1px solid #6b3b17;border-radius:14px;padding:16px 18px;color:#f6c9a0;font-size:14px}
+  footer{text-align:center;color:var(--dim);padding:50px 0 40px;font-size:14px}
+  footer a{color:var(--v1);text-decoration:none}
+  code{background:#000;padding:2px 7px;border-radius:6px;color:#9fe3ff;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="logo">▼</div> Oldu</div>
+    <a class="btn" href="https://github.com/Durgesh0496/Oldu/releases/latest/download/Oldu.dmg">Download for Mac</a>
+  </header>
+
+  <section class="hero">
+    <h1>Download <span>anything</span><br>on your Mac.</h1>
+    <p>Videos & photos from YouTube, Instagram, Facebook & <b>1000+ sites</b> — and whole <b>Google Drive folders</b> in one click. Free.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/Durgesh0496/Oldu/releases/latest/download/Oldu.dmg">⬇ Download Oldu (.dmg)</a>
+      <a class="btn ghost" href="https://github.com/Durgesh0496/Oldu">View on GitHub</a>
+    </div>
+    <div class="note">Free • macOS 12+ • Apple Silicon & Intel</div>
+  </section>
+
+  <img class="shot" src="assets/home.jpg" alt="Oldu home screen">
+
+  <div class="name">The name <b>“Oldu”</b> comes from <b>“All Do”</b> — because it does it <b>all</b>: every site, every video, every photo, even whole Google Drive folders, in one simple app.</div>
+
+  <h2>What it does</h2>
+  <p class="sub">Simple enough for anyone. Powerful under the hood.</p>
+  <div class="feat">
+    <div class="f"><div class="i">🔗</div><h3>Any link</h3><p>Paste a link, pick the quality, download. MP3 audio too.</p></div>
+    <div class="f"><div class="i">📁</div><h3>Whole Drive folders</h3><p>No zip, no 2 GB parts — every file at its original size, sub-folders kept.</p></div>
+    <div class="f"><div class="i">⏯️</div><h3>Pause & resume</h3><p>Live progress, speed and time-left. Stop and continue anytime.</p></div>
+    <div class="f"><div class="i">🎨</div><h3>4 themes</h3><p>Light & dark. Make it yours.</p></div>
+    <div class="f"><div class="i">📦</div><h3>Nothing to set up</h3><p>Everything is packed in — no Python, no installs, no fuss.</p></div>
+    <div class="f"><div class="i">💸</div><h3>Free</h3><p>Just download and use it.</p></div>
+  </div>
+
+  <h2>A look inside</h2>
+  <div class="grid2">
+    <img src="assets/drive.jpg" alt="Google Drive folder downloader">
+    <img src="assets/settings.jpg" alt="Settings and history">
+    <img src="assets/themes.jpg" alt="Four themes">
+    <img src="assets/home.jpg" alt="Home screen">
+  </div>
+
+  <h2>How to install</h2>
+  <p class="sub">Takes a minute.</p>
+  <div class="steps">
+    <div class="step">Download <b>Oldu.dmg</b> and open it, then drag <b>Oldu</b> into your <b>Applications</b> folder.</div>
+    <div class="step">In Applications, <b>right-click Oldu → Open</b>, then click <b>Open</b>. (First time only — it’s a free app, not from the Mac App Store.)</div>
+    <div class="step">That’s it. Paste a link and download.</div>
+  </div>
+  <div class="warn"><b>If macOS says “Oldu is damaged / can’t be opened”:</b> open <b>System Settings → Privacy & Security</b> and click <b>Open Anyway</b>. Or run once in Terminal: <code>xattr -dr com.apple.quarantine /Applications/Oldu.app</code></div>
+
+  <div class="cta" style="margin-top:40px">
+    <a class="btn" href="https://github.com/Durgesh0496/Oldu/releases/latest/download/Oldu.dmg">⬇ Download Oldu</a>
+  </div>
+
+  <footer>
+    Made by <b>DURGESH JANGID</b> · <a href="https://www.instagram.com/durgesh0496">@durgesh0496</a><br>
+    Need help? DM on Instagram. © 2026 · Free to use.
+  </footer>
+</div>
+</body>
+</html>
