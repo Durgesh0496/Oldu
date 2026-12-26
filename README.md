@@ -1,5 +1,5 @@
 <h1 align="center">Oldu</h1>
-<p align="center"><b>Free Video &amp; Google Drive Downloader for Mac</b><br>
+<p align="center"><b>Free Video &amp; Google Drive Downloader for Mac &amp; Windows</b><br>
 Download from YouTube, Instagram, Facebook, Pinterest, X, SoundCloud &amp; <b>1000+ sites</b> — and whole <b>Google Drive folders</b> in one click.<br>
 Made by <b>DURGESH JANGID</b>.</p>
 
@@ -27,11 +27,24 @@ Made by <b>DURGESH JANGID</b>.</p>
 | <img src="assets/themes.jpg" width="400" alt="Themes"> | Oldu Violet · Light Glass · Studio Black &amp; Gold · Ocean Blue |
 
 ## 💻 Requirements
-- macOS 12 (Monterey) or newer. Apple Silicon **and** Intel Macs.
+- **Windows 10 / 11** (64‑bit).
+- **macOS 12 (Monterey) or newer** — Apple Silicon **and** Intel Macs.
 
 ---
 
-## ⬇️ How to install (step by step)
+## ⬇️ How to install
+
+### 🪟 On Windows
+
+**1.** Go to the [**Releases**](../../releases/latest) page and download **`Oldu-Setup-1.14.0.exe`**.
+
+**2.** Double‑click it. If Windows shows a blue **"Windows protected your PC"** box, click **More info → Run anyway** — this only appears because the app isn’t signed with a paid certificate; it is safe.
+
+**3.** Follow the installer. Open **Oldu** from the Start menu or the desktop shortcut.
+
+---
+
+### 🍎 On Mac (step by step)
 
 **1. Download the app**
 Go to the [**Releases**](../../releases/latest) page and download **`Oldu.dmg`**.
