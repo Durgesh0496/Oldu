@@ -1,6 +1,6 @@
 <h1 align="center">Oldu</h1>
 <p align="center"><b>Free Video &amp; Google Drive Downloader for Mac</b><br>
-Download from YouTube, Instagram, Facebook, Pinterest, X, Vimeo &amp; <b>1000+ sites</b> — and whole <b>Google Drive folders</b> in one click.<br>
+Download from YouTube, Instagram, Facebook, Pinterest, X, SoundCloud &amp; <b>1000+ sites</b> — and whole <b>Google Drive folders</b> in one click.<br>
 Made by <b>DURGESH JANGID</b>.</p>
 
 <p align="center"><img src="assets/home.jpg" width="760" alt="Oldu home screen"></p>
